@@ -1,11 +1,18 @@
 ---
 name: youtube-otomasyon
-description: Yüzsüz (faceless) YouTube otomasyon kanalı için konsept bulma, yapay zekayla video üretme (Claude, Google AI Studio, Flow, CapCut), kanal kurma/yükleme, YouTube Studio analizi (TO, ortalama görüntülenme, 48 saat / 30 gün algoritması) ve AdSense + istisna hesabıyla ödeme alma işlerinde kullan. Kaynak - Akgün Doğaç ve Ömer, "Sıfırdan YouTube Otomasyonu Eğitimi 2026" (youtube.com/watch?v=rhw1OEN8GKk).
+description: Yüzsüz (faceless) YouTube otomasyon kanalı için konsept bulma, yapay zekayla video üretme (Claude, Google AI Studio, Flow, CapCut), kanal kurma/yükleme, YouTube Studio analizi (TO, ortalama görüntülenme, 48 saat / 30 gün algoritması) ve AdSense + istisna hesabıyla ödeme alma işlerinde kullan. Ayrıca niş/talep ölçme, güvenli kanal ve Gmail kurulumu, 3 seviye doğrulama, Claude ile senaryo iskeleti, sahnelere bölme, ElevenLabs/Leonardo/ClickVision akışı için. Kaynaklar - [K1] Akgün Doğaç ve Ömer, "Sıfırdan YouTube Otomasyonu Eğitimi 2026" (youtube.com/watch?v=rhw1OEN8GKk); [K2] Erkan Kolcu, "Yüzsüz bir YouTube kanalı ile nasıl para kazanılır? TAM KURS" (youtube.com/watch?v=p8a6jwf0QJk).
 ---
 
 # YouTube Otomasyonu (yeni başlayan seviyesi)
 
-Kurallar yalnızca kaynak videodan çıkarıldı. Zaman damgaları videodaki yeri gösterir. Rakamlar konuşmacıların kendi kanallarından verdiği örneklerdir, garanti değildir.
+Kurallar yalnızca kaynak videolardan çıkarıldı. Zaman damgaları videodaki yeri gösterir. Rakamlar konuşmacıların kendi kanallarından verdiği örneklerdir, garanti değildir.
+
+- **[K1]** Akgün Doğaç ve Ömer, "Sıfırdan YouTube Otomasyonu Eğitimi 2026" — aşağıdaki 1–58 numaralı kurallar (çelişkiler bölümünde K1-n diye anılır).
+- **[K2]** Erkan Kolcu ve ekibinden Ömer, "Yüzsüz bir YouTube kanalı ile nasıl para kazanılır? TAM KURS (2 saat)" — "Kaynak 2" bölümündeki K2-1… kuralları. K2 notları videonun otomatik İngilizce altyazısından çıkarıldı; araç adları altyazıda bozulmuş olabilir.
+
+İki kaynak çeliştiğinde "Çelişkiler" bölümüne bak.
+
+# Kaynak 1 [K1]
 
 ## Kurallar
 
@@ -85,7 +92,7 @@ Kurallar yalnızca kaynak videodan çıkarıldı. Zaman damgaları videodaki yer
 57. İstisna makbuzu hesabı e-Devlet'ten açılır. Konuşmacıya göre 2026'da yaklaşık 5,3 milyon TL'ye kadar gelir %15 stopajla alınır, şirket ve muhasebeci gerekmez. Bu bilgiyi kullanmadan önce güncel mevzuattan doğrula.
 58. Sigortalı bir işin yoksa istisna hesabını açtığın gün Bağ-Kur primi başlar. Bu yüzden parayı AdSense'te biriktir, istisna hesabını ancak tam zamanlıya geçerken aç ve bağla.
 
-## Yapma
+## Yapma [K1]
 - Sermayesiz başlarken Cash Cow kanala para harcama (29:30).
 - Rakibin tek görsel üstüne arka plan değiştiren düz formatını birebir kopyalama. Daha çok görsel kullan (47:30, 55:00).
 - "Bu fikri beğendim, hikâye yap" gibi belirsiz prompt yazma. Karakter sayısını, anlatım kişisini, dili ve formatı söyle (59:30).
@@ -96,7 +103,7 @@ Kurallar yalnızca kaynak videodan çıkarıldı. Zaman damgaları videodaki yer
 - Hikâye konseptinde oynatma listesi açma: videolar birbirinden bağımsızdır (1:25:30).
 - Studio'daki "Trendler" sekmesine güvenme (20:30).
 
-## Örnek
+## Örnek [K1]
 Hikâye konsepti iş akışı (Ömer'in videoda yaptığı, kısaltılmış):
 1. X'te konsept bul ("İyilik Öyküleri", 9 günde 5 video, 552 B izlenme).
 2. AI Studio'da kanal linki ve URL context ile analiz raporu al, ardından Claude proje promptunu iste.
@@ -105,3 +112,105 @@ Hikâye konsepti iş akışı (Ömer'in videoda yaptığı, kısaltılmış):
 5. Flow'da ajan moduyla 10 görsel üret, kapağı Pro modelde ayrı üret.
 6. CapCut kurgusu: ilk 30 saniyede 6 görsel, kalan 4 görsel yayılmış, sarı-beyaz altyazı, "pütürlü çatırtı" efekti, 1080p/30.
 7. ChatGPT'de "Tales After Dark" adı, açıklama ve 1:1 logo hazırla. Kanalı aç, videoyu yükle ("AI: Evet"), 23:00'e planla.
+
+# Kaynak 2 [K2]
+
+## Kurallar
+
+### Bakış açısı (00:00–07:00)
+K2-1. YouTube'u bir dükkân gibi gör. 5 video ya da 10 günden sonra "başarısız oldum" deme. İzleyicinin seni alışkanlık hâline getirmesi zaman alır (05:30).
+K2-2. "Olgunlaşma dönemi"ni kabul et: hata yapmak doğru yolda olduğunu gösterir. 30–60 günde başarı vaat eden eğitimciye güvenme (06:30).
+K2-3. İşlerin %80'inden fazlası talep eksikliğinden batar. En iyi videoyu yapsan da konseptin talebi yoksa çalışmaz. Önce talebi ölç (06:45).
+K2-4. Videoyu not alarak izle ve 3 ayda bir yeniden izle; her seferinde farklı şey öğrenirsin (04:30).
+
+### Niş bulma ve talep ölçme (07:00–17:00)
+K2-5. Claude veya ChatGPT'ye "[konu] için yüzsüz kanala götürecek 100 long-tail anahtar kelime ver, İngilizce" yaz (07:30).
+K2-6. Anahtar kelimeyi gizli sekmede YouTube'da ara: kişisel geçmiş sonuçları bozmasın (08:00).
+K2-7. Filtreler: Sıralama "Popülerlik", Yükleme tarihi "Bu ay", Süre "20 dakikadan uzun" (09:20–10:00).
+K2-8. Fırsat nişi: yakın zamanda açılmış, aboneye göre çok yüksek izlenen ve politikalara uyan kanal. Örnek: 10 B abone, ortalama 100 B izlenme, yani kanal kendi talebini karşılayamıyor (10:00–11:30).
+K2-9. Onay tikli büyük kanalları atla, düşük aboneli kanallara odaklan (11:30).
+K2-10. Kitlenin ülkesine bak. Kişi başı geliri düşük ülkelerden gelen yüksek izlenme az para eder; İngilizce kitleye yönel (12:00).
+K2-11. Kanala girince kontrol et: popüler videolar yeni mi, ilk yüklemeler yakın tarihli mi, az video mu var. Örnek: 9 aylık, 14 videolu kanal (14:00–15:10).
+K2-12. Para kazanma uygunluğunu kontrol et: kanalda insan dokunuşu olmalı (her şey AI olmamalı), ses ile görüntü senkron olmalı, içerik topluluk kurallarına uymalı (15:30).
+K2-13. Bütçe gerektiren animasyon kanalları yerine yapılabilir olanı seç; AI ses + AI görsel kanallar daha kolaydır (16:00–17:00).
+K2-14. Bilgin ya da hobin olan bir alanda başla; özgün değer katmak kolaylaşır (09:00).
+
+### Güvenli Gmail ve kanal ayarları (17:00–27:00, 59:00–1:07:00)
+K2-15. En az 6 aylık bir Gmail kullan. Yeni hesaplar "sıfır izlenme hapsi"ne düşebilir (17:10).
+K2-16. Para birimi yalnızca görüntülemedir, kazancı değiştirmez (18:30).
+K2-17. İkamet ülkesine yaşadığın ülkeyi yaz, hedef ülkeyi değil; YouTube gerçek ülkeni zaten bulur (20:00, 1:00:30).
+K2-18. Kanal anahtar kelimeleri: 3–4 genel, çoğu long-tail ve çok spesifik olsun, kanal dilinde yaz (ör. "maaşından memnun olmayanlar nasıl para biriktirir"). Yeni ve etkileşimi az kanalda daha önemlidir (20:30–22:30).
+K2-19. Kitle: "Hayır, çocuklara özel değil". Çocuk konseptlerinden uzak dur, reklam geliri düşer (22:30).
+K2-20. Özellik uygunluğunda "üç yeşil" görmeden video yükleme: 1. standart, 2. telefon, 3. kimlik veya video (selfie) doğrulaması. Kanal geçmişiyle doğrulamayı seçme, 2 ay sürer ve o arada içerik spam sayılabilir (23:00–24:30, 1:01:00).
+K2-21. Kanalı açtıktan sonra 1 hafta "ısıt": nişindeki videoları izle, bazılarına abone ol, yorum yap. Sonra yüklemeye başla (1:01:30).
+K2-22. Yükleme varsayılanları: başlık ve etiketi boş bırak (her videoya otomatik gelir). Açıklamaya sabit blok koy: 5 videonun başlığı + linki, tüm videoların oynatma listesi linki, kanal tanıtım metni, "abone ol" + kanal linki (1:03:00–1:06:00).
+K2-23. Her videoda açıklamanın ilk 2 satırını o videoya özel, anahtar kelimeli yaz; ilk 2 satır çok değerlidir (24:45).
+K2-24. Açıklamada iletişim için kanalın Gmail'ini değil ayrı bir e-posta yaz; saldırı riskini azaltır (25:30).
+K2-25. Finans gibi konularda "yatırım tavsiyesi değildir" yasal uyarısı ekle (25:10).
+K2-26. Görünürlük varsayılanı "Özel" olsun. Videoyu 1–3 saat özel tut, YouTube taransın ve doğru kitleyi bulsun; sonra İçerik sekmesinden herkese açık yap (25:45, 1:02:30).
+K2-27. Kategori seçmek zorunlu değil, YouTube kendisi atar (1:06:30).
+
+### Algoritma (konuşmacının yorumu, 26:00–30:00)
+K2-28. Algoritmayı "insanlar" diye düşün: görevi doğru videoyu doğru kişiyle buluşturmak. İnsan psikolojisini öğrenmek algoritmadan değerlidir (26:15).
+K2-29. Konuşmacıya göre YouTube yalnızca izlenme süresine değil, izleyicinin memnuniyetine, ruh hâline ve sorununun çözülmesine de bakar (27:00).
+K2-30. Özgünlük puanı (net bilgi kazancı): içeriğin YouTube ve Google'daki her şeyle karşılaştırılır. Anlatımın ve yaklaşımın ne kadar özgünse o kadar iyi (27:45).
+K2-31. Güven puanını etkileyenler: tekrar izlenme, sonraki videoya geçiş hızı, bilginin doğruluğu, memnuniyet, cihaz/IP geçmişi, yükleme sıklığının istikrarı. Düzenli saatte yükle, güvenilir cihaz ve internet kullan (28:30–30:15).
+K2-32. Nişi kopyalama, YouTube "kopya havuzuna" atar. Başarılı olanı bul, neden başarılı olduğunu anla, o başarıyla özgün video üret (30:30).
+
+### Başarılı videoyu analiz et (30:30–33:30)
+K2-33. "En başarılı video" = kısa sürede en çok izlenen video (ör. 1 ay önce 160 B > 2 ay önce 40 B), en çok izlenen değil (31:20, 1:07:30).
+K2-34. Konuşmacı videoyu "NRC AI" adlı bir araçla analiz ettiriyor; araç adı otomatik altyazıdan, doğrulanmadı. Analizden giriş, izleyici tutma yapıları, tetikleyiciler, CTA ve duygu analizini prompt olarak al. Claude'a kendi scriptini verip "bu analizdeki başarı metriklerini kullanarak scripti yeniden yaz, video süresini aynı tut" de (31:40–33:30).
+
+### Kanal kimliği (Ömer, 33:30–48:00)
+K2-35. Profil fotoğrafını ChatGPT'de master promptla üret (karakter, yaş, kıyafet, renkler, ifade, şeffaf arka plan). Canva'da daire çerçeveye sığdır, YouTube profil fotoğrafını daire gösterir (35:30–40:00).
+K2-36. Aynı karakterin farklı açı ve ifadelerde stok görsellerini ChatGPT'de "karakter tutarlılığını koru" diyerek üret; banner ve kapakta kullan (41:30).
+K2-37. Banner'ı Google'da "YouTube banner safe zone" şablonuyla hazırla. Yazıyı ortadaki güvenli alana koy, aksi hâlde telefonda görünmez (40:15–45:00).
+
+### Claude proje sistemi ve senaryo (45:00–1:22:00)
+K2-38. Claude'da kanal için proje aç. Instructions'a kanal adı, dil, hedef kitle (ör. 40–60 yaş ABD'li kadınlar) ve ana temaları yaz. Files'a rakip kanal ekran görüntüleri ve anahtar kelimelerini ekle (45:30–51:00).
+K2-39. Proje içinde ayrı sohbetler: kanal anahtar kelimeleri (10 genel + 10 genelden nişe daralan), kanal açıklaması. AI çıktısını oku, yapay kokan yerleri düzelt (51:00–58:00).
+K2-40. Senaryo iskeleti: rakibin en başarılı videosunun transkriptini (YouTube Transcript sitesi) analiz promptuyla ver. Sonra "YouTube script uzmanı ol, eksikleri düzelt, güçlü yanları koru, metrikleri en az bir seviye yükselt ve bir anlatım iskeleti çıkar; bundan sonra transkript veya konu vereceğim, iskelete oturtup yaz" de. Sohbetin adını "Video Script İskeleti" yap (1:07:00–1:11:30).
+K2-41. İskelete rakip transkriptlerinin yanında Wikipedia veya podcast bilgisi de verebilirsin (1:10:00).
+K2-42. Senaryoyu önce İngilizce, tek paragraf, kopyala-yapıştıra uygun yazdır; seslendirme sırasında kanal diline çevir (1:12:00).
+K2-43. Uzunluk: rakiplerin ortalama video süresine eşitle (VidIQ eklentisiyle bak). Yaklaşık 1.000 karakter = 1 dakika (13 dk ≈ 13.000 karakter). 11–15 B arası kabul; 3 B veya 23 B gibi sapmaları yeniden yazdır (1:12:30–1:15:30).
+K2-44. İkinci bir araçla aynı konuda alternatif script ve revizyonlar üret ("Withking AI" diye geçiyor, ad doğrulanmadı). Claude'a iki Word dosyasını verip "Video 1'i taslak al, Video 2'deki başarılı metrik, cümle ve ilginç kısımları ekle, 13.000 karakter tek paragraf yaz" de (1:15:30–1:20:30).
+K2-45. Scripti anlam akışına göre sahnelere böl, hiçbir şey ekleme/çıkarma. 13 dk için 13 yerine 26 sahne (her 30 sn'de yeni görsel) öner; vaktin varsa 39 (20 sn) (1:20:30–1:23:30).
+K2-46. Üç dosya tut: (1) tek paragraf orijinal, başlık/açıklama/10 etiket SEO'su için; (2) İngilizce sahnelere bölünmüş, görsel promptları için; (3) Türkçe sahnelere bölünmüş, seslendirme öncesi düzeltme için (1:23:30–1:26:00).
+K2-47. SEO promptu: "Bu scripte uygun, SEO'su güçlü, YouTube'da arama hacmi yüksek kelimeler içeren başlık, açıklama ve 10 etiket yaz" (1:26:00).
+K2-48. AI scripti baştan sona oku ve yapay kokan yerlerin yaklaşık %30–40'ını elle değiştir (1:26:30).
+K2-49. 30 günlük içerik planı ve günlük topluluk gönderisi (metin, soru, anket, meme fikri) için de proje içinde ayrı promptlar kullan (1:41:30).
+
+### Seslendirme, görsel, kurgu, kapak (1:27:00–1:46:00)
+K2-50. Her sahneyi DeepL ile kanal diline çevir, ElevenLabs'te seslendir. Ses seçerken rakiplerin kullandığı sese benzer bir ses seç. Dosyaları "sahne 1, sahne 2…" diye adlandır (1:27:30–1:31:00).
+K2-51. Görsel iskeleti: Claude'a rakip videodan bir ekran görüntüsü verip çizim stilini analiz ettir. Önce o görselin Leonardo promptunu yazdırıp test et; benzer çıkarsa "bundan sonra varsayılan stil bu" de. Sohbetin adını "Görsel Prompt İskeleti" yap (1:31:00–1:35:30).
+K2-52. Leonardo AI'da (önerilen model Diffusion 4.5, yatay, Large) her sahneye bir görsel üret, "sahne N" diye kaydet. Bir-iki videodan sonra İngilizce sahne dosyasını tek seferde verip tüm promptları tek Word dosyasında iste (1:33:00–1:38:00).
+K2-53. Ses ve görsel aynı sahne numarasıyla eşleşince senkron olur; kanal dilini bilmesen bile video üretebilirsin (1:38:30).
+K2-54. CapCut'ta sahne ses+görsellerini sırayla diz; keyframe, geçiş ve küçük efektler ekle; hareketi scriptle uyumlu yap (1:39:00–1:41:00).
+K2-55. Kapak için ClickVision: rakip kapağını "YouTube'dan kapak çek" ile referans al, kanal karakterini 3 görselle avatar olarak yükle (farklı açılar daha iyi), "şablondaki karakter yerine bizim karakteri kullan, gerisi aynı kalsın" de, 2 varyant üret (1:43:00–1:46:00).
+K2-56. Para kazanma politikaları sık değişir; videodaki bilgi yerine güncel resmi politikayı oku (1:50:30).
+
+## Yapma [K2]
+- Hindi gibi düşük gelirli kitleden izlenen kanalı yüksek izlenmesine bakıp seçme (12:00).
+- Kanal geçmişiyle doğrulama bekleme; kimlik veya video doğrulaması yap (24:00, 1:01:00).
+- Videoyu yükler yüklemez herkese açık yapma (25:45).
+- Yükleme varsayılanlarına başlık veya etiket yazma (1:03:00).
+- Kanal Gmail'ini açıklamada iletişim adresi olarak yazma (25:30).
+- Başarılı kanalı birebir kopyalama (30:30).
+- Çocuk konseptine girme (22:30).
+
+## Örnek [K2]
+Ömer'in iş akışı (İspanyolca "Japon kültürü" kanalı, 11 videoda 2.000 abone):
+1. ChatGPT'de kimono giymiş 30'lu yaşlarda Japon kadın karakteri ile profil fotoğrafı, Canva'da daire çerçeve ve güvenli alanlı banner.
+2. Claude'da "Japan channel" projesi: hedef kitle 40–60 yaş ABD'li kadınlar; 20 anahtar kelime ve kanal açıklaması.
+3. Rakibin en başarılı videosunun transkriptinden "Video Script İskeleti"; başka bir rakip videoyu iskelete oturtup 13.000 karakter İngilizce script (12.700 çıktı, kabul).
+4. İkinci araçla alternatif script, Claude'da birleştirme (13.336 karakter), 26 sahneye bölme, Türkçe çeviri.
+5. SEO: başlık, açıklama, 10 etiket. Seslendirme: DeepL ile İspanyolca, ElevenLabs. Görsel: Leonardo, rakip stiline göre.
+6. CapCut'ta keyframe ve geçişlerle kurgu, ClickVision'da karakterli kapak.
+
+# Çelişkiler [K1 ↔ K2]
+- **Kanal anahtar kelimeleri ve etiketler:** K1 hiç ekleme, algoritmaya bırak der (K1-37, 39). K2 kanal anahtar kelimelerini long-tail ve spesifik eklemeyi, video etiketlerini her videoda elle girmeyi önerir (K2-18, K2-47).
+- **Yükleme zamanı:** K1 videoyu ABD akşamına planlar (K1-40). K2 önce 1–3 saat özel bırakıp sonra açmayı önerir (K2-26).
+- **Doğrulama:** K1 yalnızca telefon doğrulamasından söz eder (K1-38). K2 üç seviyenin hepsini (kimlik/video dahil) yüklemeden önce şart koşar (K2-20).
+- **Kanal markalaması:** K1 hikâye konseptinde banner gerekmez der (K1-35). K2 karakterli profil fotoğrafı ve banner hazırlar (K2-35–37).
+- **Mail hesabı:** K1 yeni açılmış mail kullanır (K1-36). K2 en az 6 aylık Gmail ister (K2-15).
+- Ortak noktalar: ülkeye yaşadığın yeri yaz, kategori önemsiz, çocuklara özel değil seç, kopyalama yerine özgünleş, rakibin kısa sürede en çok izlenen videosunu referans al.
